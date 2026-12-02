@@ -25,11 +25,11 @@ format:
 :::
 
 ::: {style="text-align: center;"}
-<br> [Download our digital slide for your waiting room screens:](downloads/digital_slide.pdf){download="digital_slide.pdf"} <br>
+<br> [Download our digital slide for your waiting room screens:](downloads/digital_slide.pdf){download="digital_slide_new.pdf"} <br>
 :::
 
 ::: {style="text-align: center;"}
-![](downloads/digital_slide.jpg){width="80%" fig-align="center"}
+![](downloads/digital_slide_new.jpg){width="80%" fig-align="center"}
 :::
 
 ::: {style="text-align: center;"}
