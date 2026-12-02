@@ -37,7 +37,7 @@ The Royal College of General Practitioners
 
 [rcgp.org.uk](https://www.rcgp.org.uk/)
 
-<a href="https://www.rcgp.org.uk/" target="_blank" rel="noopener noreferrer"> <img src="images/Royal-college-of-General-Practitioners_white_rectangle.jpg" alt="The Royal College of General Practitioners" style="width:80%; display:block; margin:0 auto;"/> </a>
+<a href="https://www.rcgp.org.uk/" target="_blank" rel="noopener noreferrer"> <img src="images/Royal-college-of-General-Practitioners_white_rectangle_updated.jpg" alt="The Royal College of General Practitioners" style="width:80%; display:block; margin:0 auto;"/> </a>
 
 <br> <br> <br>
 
